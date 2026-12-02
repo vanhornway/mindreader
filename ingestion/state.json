@@ -629,7 +629,8 @@
           "sVz7k4rlXU8": true,
           "Nk2i76qggmc": true,
           "TtmlpKNMxcg": true,
-          "3RthLAVII2E": true
+          "3RthLAVII2E": true,
+          "GHqxg1NWgZE": true
         },
         "backfill_page_token": null,
         "backfill_done": true,
@@ -656,11 +657,16 @@
       "https://natesnewsletter.substack.com/p/ai-spending-cheaper-models": true,
       "https://natesnewsletter.substack.com/p/ai-evals-pricing-power": true,
       "https://natesnewsletter.substack.com/p/oddboro-manage-multiple-ai-agents-launch": true,
-      "https://natesnewsletter.substack.com/p/claude-fable-5-2-worth-it": true
+      "https://natesnewsletter.substack.com/p/claude-fable-5-2-worth-it": true,
+      "https://natesnewsletter.substack.com/p/how-ai-is-changing-jobs": true,
+      "https://natesnewsletter.substack.com/p/how-to-evaluate-ai-output": true,
+      "https://natesnewsletter.substack.com/p/jensen-huang-scandal-nvidia-chips": true,
+      "https://natesnewsletter.substack.com/p/ai-data-center-backlash": true,
+      "https://natesnewsletter.substack.com/p/openai-pando-git-backend": true
     },
     "articles": {},
     "backfill_cursor": {},
-    "last_run": "2026-11-30T18:44:19.302202+00:00"
+    "last_run": "2026-12-02T01:40:55.401044+00:00"
   },
   "dr_berg": {
     "youtube": {
@@ -1198,9 +1204,16 @@
           "ZvOovYHECbA": true,
           "TnDuhj9DbGM": true,
           "6TCCuJx5AHw": true,
-          "6MHXjCM6V2M": true
+          "6MHXjCM6V2M": true,
+          "BKnIPID2G_4": true,
+          "pmzOPnkiBHk": true,
+          "xlRL_nU-AE8": true,
+          "l7xxxCGAITc": true,
+          "noFJb6DAayA": true,
+          "MprXrRFe3Gk": true,
+          "2BjRyUTwVbg": true
         },
-        "backfill_page_token": "CNkCEAA",
+        "backfill_page_token": "CN4CEAA",
         "backfill_done": false,
         "first_run_done": true
       }
@@ -1208,7 +1221,7 @@
     "substack": {},
     "articles": {},
     "backfill_cursor": {},
-    "last_run": "2026-11-30T18:44:23.583192+00:00"
+    "last_run": "2026-12-02T01:41:00.925749+00:00"
   },
   "andrew_ng": {
     "youtube": {
@@ -1715,10 +1728,15 @@
       "https://www.deeplearning.ai/the-batch/issue-380": true,
       "https://www.deeplearning.ai/the-batch/tag/nov-06-2026": true,
       "https://www.deeplearning.ai/the-batch/tag/oct-23-2026": true,
-      "https://www.deeplearning.ai/the-batch/tag/oct-16-2026": true
+      "https://www.deeplearning.ai/the-batch/tag/oct-16-2026": true,
+      "https://www.deeplearning.ai/the-batch/issue-375": true,
+      "https://www.deeplearning.ai/the-batch/issue-368": true,
+      "https://www.deeplearning.ai/the-batch/issue-376": true,
+      "https://www.deeplearning.ai/the-batch/issue-379": true,
+      "https://www.deeplearning.ai/the-batch/tag/sep-18-2026": true
     },
     "articles": {},
     "backfill_cursor": {},
-    "last_run": "2026-11-30T18:44:23.990964+00:00"
+    "last_run": "2026-12-02T01:41:08.264825+00:00"
   }
 }

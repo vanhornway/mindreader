@@ -4726,3 +4726,53 @@ Oct 16, 2026 Data Mixing, Minus the Guesswork: Research from the team behind Cau
 
 ---
 
+## Issue 375
+
+**Source:** Substack (The Batch (DeepLearning.AI newsletter)) | **Date:** 
+**URL:** https://www.deeplearning.ai/the-batch/issue-375
+**Tags:** 
+
+Loading the Elevenlabs Text to Speech AudioNative Player... Dear friends, The gulf between LLM performance on verifiable tasks vs. unverifiable tasks that require judgement is larger than most people realize. Verifiable tasks, like coding or solving math problems, have a right answer that can be che...
+
+---
+
+## Issue 368
+
+**Source:** Substack (The Batch (DeepLearning.AI newsletter)) | **Date:** 
+**URL:** https://www.deeplearning.ai/the-batch/issue-368
+**Tags:** 
+
+Loading the Elevenlabs Text to Speech AudioNative Player... Dear friends, How have software engineering fundamentals changed with agentic coding? Even when you use a coding agent to write all your code, understanding software fundamentals is important for steering your agent to make the tradeoffs yo...
+
+---
+
+## Issue 376
+
+**Source:** Substack (The Batch (DeepLearning.AI newsletter)) | **Date:** 
+**URL:** https://www.deeplearning.ai/the-batch/issue-376
+**Tags:** 
+
+Loading the Elevenlabs Text to Speech AudioNative Player... Dear friends, What should an engineering leader such as a VP Engineering or an Engineering manager do to help their team become more proficient in AI? I speak regularly with engineering leaders, and want to share some effective practices. I...
+
+---
+
+## Issue 379
+
+**Source:** Substack (The Batch (DeepLearning.AI newsletter)) | **Date:** 
+**URL:** https://www.deeplearning.ai/the-batch/issue-379
+**Tags:** 
+
+Loading the Elevenlabs Text to Speech AudioNative Player... Dear friends, Building an agent harness has been a rapidly growing method to build an AI agent. The OpenWorker project just released the open source OpenWorker Agent Harness SDK , which I invite you to check out. If you have not built an ag...
+
+---
+
+## Issue 380
+
+**Source:** Substack (The Batch (DeepLearning.AI newsletter)) | **Date:** 
+**URL:** https://www.deeplearning.ai/the-batch/issue-380
+**Tags:** 
+
+Loading the Elevenlabs Text to Speech AudioNative Player... Dear friends, I was saddened to hear about Jensen Huang resigning from Nvidia last week. Yes, Jensen made serious mistakes . At the same time, he is a brilliant leader that has done tremendous work growing AI — providing compute to power tr...
+
+---
+

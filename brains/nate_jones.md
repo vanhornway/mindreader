@@ -196,3 +196,43 @@ A few people in my community have told me Fable 5.2 is too expensive to use. The
 
 ---
 
+## The median company spends $16 a month per employee on AI. The top 1% spend about $10,200. Four interview questions tell you which one you're walking into.
+
+**Source:** Substack (Nate's Newsletter) | **Date:** Tue, 01 De
+**URL:** https://natesnewsletter.substack.com/p/how-ai-is-changing-jobs
+**Tags:** 
+
+An operator told me he was giving his virtual assistant thirty days’ notice. She handled his email, calendar, LinkedIn, and outbound lists. She was already using Perplexity to help with the work. She had followed the advice. Learn the tools. Get faster. Keep up. He still believed an agent could hand...
+
+---
+
+## Executive Briefing: How to judge the AI answer nobody expected before your team reruns it or ships it. Four prompts, plus a brief for handing agents more of the work.
+
+**Source:** Substack (Nate's Newsletter) | **Date:** Sun, 29 No
+**URL:** https://natesnewsletter.substack.com/p/how-to-evaluate-ai-output
+**Tags:** 
+
+This September, a physicist received an AI answer that fell short of what he had asked for. The model said so near the top. It had found a mathematical construction with an awkward limitation: follow one of its magnetic field lines all the way around, and you’d return to the same point. The physicis...
+
+---
+
+## Executive Briefing: If the Data-Center Backlash Leaves Fewer AI Suppliers, Who Will Your Company Rent Capacity From in 2027, and at What Price?
+
+**Source:** Substack (Nate's Newsletter) | **Date:** Sun, 08 No
+**URL:** https://natesnewsletter.substack.com/p/ai-data-center-backlash
+**Tags:** 
+
+The AI buildout had a terrible night on November 3. Across dozens of local ballot measures, voters delivered a resounding rebuke to data-center development. In Edgewater, Florida, unofficial results showed more than three-quarters supporting a prohibition on new data centers. And Americans are still...
+
+---
+
+## In my interview, OpenAI's CTO of Applications Vijaye Raji said more code gets thrown away now that coding is cheap. How to decide what your team keeps and scraps.
+
+**Source:** Substack (Nate's Newsletter) | **Date:** Fri, 06 No
+**URL:** https://natesnewsletter.substack.com/p/openai-pando-git-backend
+**Tags:** 
+
+OpenAI’s coding agents increased the amount of work moving through its development systems. Engineers could pursue more changes at once, and agents repeatedly retrieved code, ran tests, and submitted their work. The infrastructure that supported those activities struggled to keep up. OpenAI built Pa...
+
+---
+

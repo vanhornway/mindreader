@@ -643,7 +643,8 @@
           "PZc9_cGi_38": true,
           "E-4eMhOksto": true,
           "AXOGHQcxBY0": true,
-          "yFzWBOODNLk": true
+          "yFzWBOODNLk": true,
+          "oFqTwZolwws": true
         },
         "backfill_page_token": null,
         "backfill_done": true,
@@ -679,7 +680,7 @@
     },
     "articles": {},
     "backfill_cursor": {},
-    "last_run": "2026-12-15T00:59:13.681409+00:00"
+    "last_run": "2026-12-16T02:02:11.956208+00:00"
   },
   "dr_berg": {
     "youtube": {
@@ -1295,9 +1296,16 @@
           "xuwhBVhQ3Hc": true,
           "D_d54aFY8w4": true,
           "s-8QefIQRkQ": true,
-          "tRrbx22Ibqc": true
+          "tRrbx22Ibqc": true,
+          "5nSvjjw9aAQ": true,
+          "5BlM1mja5hw": true,
+          "lrhLxPwGWcE": true,
+          "UmSzGNzPTzo": true,
+          "KKw1m7VjyWg": true,
+          "zix1f4Mk3ng": true,
+          "IO11nHiZseQ": true
         },
-        "backfill_page_token": "CJoDEAA",
+        "backfill_page_token": "CJ8DEAA",
         "backfill_done": false,
         "first_run_done": true
       }
@@ -1305,7 +1313,7 @@
     "substack": {},
     "articles": {},
     "backfill_cursor": {},
-    "last_run": "2026-12-15T00:59:21.951510+00:00"
+    "last_run": "2026-12-16T02:02:17.459940+00:00"
   },
   "andrew_ng": {
     "youtube": {
@@ -1823,6 +1831,6 @@
     },
     "articles": {},
     "backfill_cursor": {},
-    "last_run": "2026-12-15T00:59:22.431321+00:00"
+    "last_run": "2026-12-16T02:02:17.846279+00:00"
   }
 }

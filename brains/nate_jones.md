@@ -236,3 +236,93 @@ OpenAI’s coding agents increased the amount of work moving through its develop
 
 ---
 
+## You could tell an engineer what's wrong with software you'd never know how to build. How you'd start building it yourself, from phone videos to the first two prompts.
+
+**Source:** Substack (Nate's Newsletter) | **Date:** Fri, 18 De
+**URL:** https://natesnewsletter.substack.com/p/gpt-6-3-astra-review
+**Tags:** 
+
+A lot of people on X started counting OpenAI out when GPT-6.2 Astra shipped on November 17th. Software developer Theo Browne posted this about 6.2 that morning. OpenAI shipped GPT-6.3 Astra 24 days later, on December 11th. Theo again: We spend an awful lot of time talking about who’s winning the AI ...
+
+---
+
+## Reuters says the latest wave of AI hacks hit NASA. Two thirds of the government servers in the attacker's logs belonged to local governments, the kind that hold your records.
+
+**Source:** Substack (Nate's Newsletter) | **Date:** Wed, 16 De
+**URL:** https://natesnewsletter.substack.com/p/ai-hacking-second-wave
+**Tags:** 
+
+How much of your email could an AI agent steal without ever getting into your account? Open your Sent folder and think about where else all that mail is sitting. On Monday Reuters reported that NASA got hit in the latest wave of AI hacks. The hackers’ own records suggest they got hold of NASA employ...
+
+---
+
+## Your company won't let you get good at AI, so practice at home. Paste the companion guide's first prompt, complain about your week and get a useful result in 15 minutes.
+
+**Source:** Substack (Nate's Newsletter) | **Date:** Tue, 15 De
+**URL:** https://natesnewsletter.substack.com/p/ai-at-work-falling-behind
+**Tags:** 
+
+I’ve seen the look in a product manager’s eyes when they realize they’re interviewing for a job they thought they already had. I know because I’ve been the guy asking the question. “When you built the prototype, what did the customer do that surprised you?” What prototype? I’ve seen people freeze up...
+
+---
+
+## Executive briefing: If your agents run on AWS, Greenlight can now draft rules for what they're allowed to do. What it covers, and what it still leaves to you.
+
+**Source:** Substack (Nate's Newsletter) | **Date:** Sun, 13 De
+**URL:** https://natesnewsletter.substack.com/p/ai-formal-verification
+**Tags:** 
+
+In October, Anthropic and Theorem reported proving security properties across 123 open-source libraries. A few weeks later, Google DeepMind published work on the security of a compiled build of Signal’s protocol library, and Harmonic expanded its verification product into Rust. Then, on December 1, ...
+
+---
+
+## Anthropic's 16-agent compiler stalled until a human redesigned the work. Why adding a 17th agent wouldn't have helped, and what did.
+
+**Source:** Substack (Nate's Newsletter) | **Date:** Thu, 10 De
+**URL:** https://natesnewsletter.substack.com/p/when-to-use-multi-agent-ai
+**Tags:** 
+
+AI swarms, groups of tool-using AI agents working toward a shared result, are wildly overhyped. The pitch starts with something real: work you can’t get done with one agent becomes possible with a team. Then it stretches into a bad theory of business: your company’s hardest problems remain unsolved ...
+
+---
+
+## If your team says AI saves two hours a day but you can't see it in the results, you're not alone. Why 2027 makes that harder to ignore, plus 6 more predictions.
+
+**Source:** Substack (Nate's Newsletter) | **Date:** Tue, 08 De
+**URL:** https://natesnewsletter.substack.com/p/future-of-ai-predictions
+**Tags:** 
+
+If AI lets your engineers ship code 5 to 10 times faster, who catches what breaks after it ships? Bain & Company put numbers on that question in their new report, AI in Software Engineering: The Reliability Paradox. They surveyed 293 tech and engineering leaders in April. Those leaders expect releas...
+
+---
+
+## Executive briefing: Your team delivers a service brilliantly for 10 accounts and never consistently for 1,000? Where to start with AI.
+
+**Source:** Substack (Nate's Newsletter) | **Date:** Sun, 06 De
+**URL:** https://natesnewsletter.substack.com/p/aschenbrenner-ai-2027-predictions
+**Tags:** 
+
+Leopold Aschenbrenner is so bullish on AI that even NVIDIA’s accumulated engineering expertise looks disposable in his forecast. He expects AI to weaken the advantages behind its chips and software, while allowing for strong sales over the next couple of years. His enthusiasm for the technology turn...
+
+---
+
+## Should you be worried about AI ending humanity? I expect AI to get far more powerful and still think it's vanishingly unlikely, and that you can keep making plans.
+
+**Source:** Substack (Nate's Newsletter) | **Date:** Fri, 04 De
+**URL:** https://natesnewsletter.substack.com/p/future-of-ai-and-humanity
+**Tags:** 
+
+If you’ve been wondering whether there’s any point in planning for the future right now, you aren’t alone. Maybe you’re worried about what kind of world your kids are growing up into. Or you’re trying to decide what to learn, whether to change careers, or whether to start something that will take ye...
+
+---
+
+## An app that would normally show up four months after a strategy meeting got built during the meeting itself. What that changes about your job as a manager.
+
+**Source:** Substack (Nate's Newsletter) | **Date:** Wed, 02 De
+**URL:** https://natesnewsletter.substack.com/p/chatgptforce-salesforce-ai-agents
+**Tags:** 
+
+Patrick Stokes has a fairly blunt description of how the software industry initially responded to ChatGPT. Everybody opened the application they already had, added a sidebar about 300 pixels wide, put a chatbot in it, and declared victory. Salesforce did it too. Patrick, President of Applications an...
+
+---
+

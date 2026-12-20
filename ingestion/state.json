@@ -647,7 +647,8 @@
           "oFqTwZolwws": true,
           "YJRg0mnzS8k": true,
           "OY7OxYSk520": true,
-          "twty0G3RHGc": true
+          "twty0G3RHGc": true,
+          "PWNE6PEYvow": true
         },
         "backfill_page_token": null,
         "backfill_done": true,
@@ -679,11 +680,20 @@
       "https://natesnewsletter.substack.com/p/how-to-evaluate-ai-output": true,
       "https://natesnewsletter.substack.com/p/jensen-huang-scandal-nvidia-chips": true,
       "https://natesnewsletter.substack.com/p/ai-data-center-backlash": true,
-      "https://natesnewsletter.substack.com/p/openai-pando-git-backend": true
+      "https://natesnewsletter.substack.com/p/openai-pando-git-backend": true,
+      "https://natesnewsletter.substack.com/p/gpt-6-3-astra-review": true,
+      "https://natesnewsletter.substack.com/p/ai-hacking-second-wave": true,
+      "https://natesnewsletter.substack.com/p/ai-at-work-falling-behind": true,
+      "https://natesnewsletter.substack.com/p/ai-formal-verification": true,
+      "https://natesnewsletter.substack.com/p/when-to-use-multi-agent-ai": true,
+      "https://natesnewsletter.substack.com/p/future-of-ai-predictions": true,
+      "https://natesnewsletter.substack.com/p/aschenbrenner-ai-2027-predictions": true,
+      "https://natesnewsletter.substack.com/p/future-of-ai-and-humanity": true,
+      "https://natesnewsletter.substack.com/p/chatgptforce-salesforce-ai-agents": true
     },
     "articles": {},
     "backfill_cursor": {},
-    "last_run": "2026-12-19T11:40:33.300087+00:00"
+    "last_run": "2026-12-20T11:49:01.776093+00:00"
   },
   "dr_berg": {
     "youtube": {
@@ -1326,9 +1336,16 @@
           "AWUC68b4ky0": true,
           "1FPKsx2YlaY": true,
           "Es5RdHnD4lY": true,
-          "qGUEdmHQuvM": true
+          "qGUEdmHQuvM": true,
+          "qbFBIz-TRUc": true,
+          "OT0C-FkVGrI": true,
+          "y3YX8SdustQ": true,
+          "CoyxSU1n3mI": true,
+          "gQaGkVHQjV0": true,
+          "Cyrl7IORLcw": true,
+          "BZNEhyDakh4": true
         },
-        "backfill_page_token": "CLMDEAA",
+        "backfill_page_token": "CLgDEAA",
         "backfill_done": false,
         "first_run_done": true
       }
@@ -1336,7 +1353,7 @@
     "substack": {},
     "articles": {},
     "backfill_cursor": {},
-    "last_run": "2026-12-19T11:40:37.886172+00:00"
+    "last_run": "2026-12-20T11:49:06.544723+00:00"
   },
   "andrew_ng": {
     "youtube": {
@@ -1851,10 +1868,14 @@
       "https://www.deeplearning.ai/the-batch/issue-368": true,
       "https://www.deeplearning.ai/the-batch/issue-376": true,
       "https://www.deeplearning.ai/the-batch/issue-379": true,
-      "https://www.deeplearning.ai/the-batch/tag/sep-18-2026": true
+      "https://www.deeplearning.ai/the-batch/tag/sep-18-2026": true,
+      "https://www.deeplearning.ai/the-batch/issue-377": true,
+      "https://www.deeplearning.ai/the-batch/tag/oct-09-2026": true,
+      "https://www.deeplearning.ai/the-batch/issue-378": true,
+      "https://www.deeplearning.ai/the-batch/issue-369": true
     },
     "articles": {},
     "backfill_cursor": {},
-    "last_run": "2026-12-19T11:40:38.377609+00:00"
+    "last_run": "2026-12-20T11:49:12.256795+00:00"
   }
 }

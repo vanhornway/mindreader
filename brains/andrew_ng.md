@@ -4776,3 +4776,63 @@ Loading the Elevenlabs Text to Speech AudioNative Player... Dear friends, I was 
 
 ---
 
+## Data Points
+
+**Source:** Substack (The Batch (DeepLearning.AI newsletter)) | **Date:** 
+**URL:** https://www.deeplearning.ai/the-batch/tag/data-points
+**Tags:** 
+
+Data Points Google’s Lyria 4 blends user-made and AI music: Skydive gives OpenAI users always-on voice control Kling 4.5, a video model that lets users preview before final. Gemini Decision 2, Google’s updated System One model. Open model developers fight back against AI legislation. Anthropic highl...
+
+---
+
+## Issue 377
+
+**Source:** Substack (The Batch (DeepLearning.AI newsletter)) | **Date:** 
+**URL:** https://www.deeplearning.ai/the-batch/issue-377
+**Tags:** 
+
+Loading the Elevenlabs Text to Speech AudioNative Player... Dear friends, Following our annual tradition, this special Halloween edition of The Batch treats leading AI fears. AI’s potency means our community has real problems to solve. At the same time, fear-mongering has long been a tactic for drum...
+
+---
+
+## Issue 376
+
+**Source:** Substack (The Batch (DeepLearning.AI newsletter)) | **Date:** 
+**URL:** https://www.deeplearning.ai/the-batch/issue-376
+**Tags:** 
+
+Loading the Elevenlabs Text to Speech AudioNative Player... Dear friends, What should an engineering leader such as a VP Engineering or an Engineering manager do to help their team become more proficient in AI? I speak regularly with engineering leaders, and want to share some effective practices. I...
+
+---
+
+## Issue 286
+
+**Source:** Substack (The Batch (DeepLearning.AI newsletter)) | **Date:** 
+**URL:** https://www.deeplearning.ai/the-batch/issue-286
+**Tags:** 
+
+Dear friends, The buzz over DeepSeek this week crystallized, for many people, a few important trends that have been happening in plain sight: (i) China is catching up to the U.S. in generative AI, with implications for the AI supply chain. (ii) Open weight models are commoditizing the foundation-mod...
+
+---
+
+## Issue 378
+
+**Source:** Substack (The Batch (DeepLearning.AI newsletter)) | **Date:** 
+**URL:** https://www.deeplearning.ai/the-batch/issue-378
+**Tags:** 
+
+Loading the Elevenlabs Text to Speech AudioNative Player... Dear friends, LinkedIn data shows that AI has helped create 2 million jobs . Further, AI Engineer is among the top 10 fastest-growing jobs in seven major economies. I know many people are worried about job loss — and there have been painful...
+
+---
+
+## Issue 369
+
+**Source:** Substack (The Batch (DeepLearning.AI newsletter)) | **Date:** 
+**URL:** https://www.deeplearning.ai/the-batch/issue-369
+**Tags:** 
+
+Loading the Elevenlabs Text to Speech AudioNative Player... Dear friends, A key AI engineering skill is using coding agents. Your skill at steering them both to write code and to carry out non-code tasks, such as analyzing data or managing system operations, allows you to get a lot more done. The ra...
+
+---
+

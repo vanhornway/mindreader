@@ -695,11 +695,14 @@
       "https://natesnewsletter.substack.com/p/future-of-ai-predictions": true,
       "https://natesnewsletter.substack.com/p/aschenbrenner-ai-2027-predictions": true,
       "https://natesnewsletter.substack.com/p/future-of-ai-and-humanity": true,
-      "https://natesnewsletter.substack.com/p/chatgptforce-salesforce-ai-agents": true
+      "https://natesnewsletter.substack.com/p/chatgptforce-salesforce-ai-agents": true,
+      "https://natesnewsletter.substack.com/p/ai-skills-edge-same-model": true,
+      "https://natesnewsletter.substack.com/p/is-saas-dead": true,
+      "https://natesnewsletter.substack.com/p/enterprise-ai-agent-memory": true
     },
     "articles": {},
     "backfill_cursor": {},
-    "last_run": "2026-12-25T13:19:26.110331+00:00"
+    "last_run": "2026-12-26T12:39:33.348330+00:00"
   },
   "dr_berg": {
     "youtube": {
@@ -1377,9 +1380,12 @@
           "cPDHHIgcwlU": true,
           "4bpS3VVrKO0": true,
           "HfknEr2ctRI": true,
-          "YKZ3PV5mBGw": true
+          "YKZ3PV5mBGw": true,
+          "DxKNSnVHtmM": true,
+          "1XDIC59gPeo": true,
+          "f7bQGGW3UTg": true
         },
-        "backfill_page_token": "CNEDEAA",
+        "backfill_page_token": "CNYDEAA",
         "backfill_done": false,
         "first_run_done": true
       }
@@ -1387,7 +1393,7 @@
     "substack": {},
     "articles": {},
     "backfill_cursor": {},
-    "last_run": "2026-12-25T13:19:31.019126+00:00"
+    "last_run": "2026-12-26T12:39:36.330665+00:00"
   },
   "andrew_ng": {
     "youtube": {
@@ -1906,10 +1912,16 @@
       "https://www.deeplearning.ai/the-batch/issue-377": true,
       "https://www.deeplearning.ai/the-batch/tag/oct-09-2026": true,
       "https://www.deeplearning.ai/the-batch/issue-378": true,
-      "https://www.deeplearning.ai/the-batch/issue-369": true
+      "https://www.deeplearning.ai/the-batch/issue-369": true,
+      "https://www.deeplearning.ai/the-batch/tag/dec-11-2026": true,
+      "https://www.deeplearning.ai/the-batch/issue-370": true,
+      "https://www.deeplearning.ai/the-batch/issue-381": true,
+      "https://www.deeplearning.ai/the-batch/tag/nov-27-2026": true,
+      "https://www.deeplearning.ai/the-batch/tag/nov-13-2026": true,
+      "https://www.deeplearning.ai/the-batch/tag/dec-18-2026": true
     },
     "articles": {},
     "backfill_cursor": {},
-    "last_run": "2026-12-25T13:19:31.478867+00:00"
+    "last_run": "2026-12-26T12:39:41.575138+00:00"
   }
 }

@@ -4836,3 +4836,53 @@ Loading the Elevenlabs Text to Speech AudioNative Player... Dear friends, A key 
 
 ---
 
+## Issue 370
+
+**Source:** Substack (The Batch (DeepLearning.AI newsletter)) | **Date:** 
+**URL:** https://www.deeplearning.ai/the-batch/issue-370
+**Tags:** 
+
+Loading the Elevenlabs Text to Speech AudioNative Player... Dear friends, When you’re skilled at AI Engineering, your best work won’t be merely implementing a product that someone else spec’ed out. Instead, you will actively shape the build. Before modern AI tools accelerated and expanded what a sin...
+
+---
+
+## Deepseek R1 An Affordable Rival To Openais O1
+
+**Source:** Substack (The Batch (DeepLearning.AI newsletter)) | **Date:** 
+**URL:** https://www.deeplearning.ai/the-batch/deepseek-r1-an-affordable-rival-to-openais-o1
+**Tags:** 
+
+A new open model rivals OpenAI’s o1, and it’s free to use or modify. What’s new: DeepSeek released DeepSeek-R1 , a large language model that executes long lines of reasoning before producing output. The code and weights are licensed freely for commercial and personal use, including training new mode...
+
+---
+
+## Issue 381
+
+**Source:** Substack (The Batch (DeepLearning.AI newsletter)) | **Date:** 
+**URL:** https://www.deeplearning.ai/the-batch/issue-381
+**Tags:** 
+
+Loading the Elevenlabs Text to Speech AudioNative Player... Dear friends, I look forward to seeing many of you at AI Dev in New York City on Monday Nov 30th! It is Thanksgiving here in the U.S., and I am reflecting on how grateful I am to be part of the AI community and for the incredible opportunit...
+
+---
+
+## Issue 380
+
+**Source:** Substack (The Batch (DeepLearning.AI newsletter)) | **Date:** 
+**URL:** https://www.deeplearning.ai/the-batch/issue-380
+**Tags:** 
+
+Loading the Elevenlabs Text to Speech AudioNative Player... Dear friends, I was saddened to hear about Jensen Huang resigning from Nvidia last week. Yes, Jensen made serious mistakes . At the same time, he is a brilliant leader that has done tremendous work growing AI — providing compute to power tr...
+
+---
+
+## Nov 13 2026
+
+**Source:** Substack (The Batch (DeepLearning.AI newsletter)) | **Date:** 
+**URL:** https://www.deeplearning.ai/the-batch/tag/nov-13-2026
+**Tags:** 
+
+Nov 13, 2026 Retrieval for RAG-Resistant Docs: An agent that searches, outlines, and reads entire documents outperforms chunk-and-embed retrieval Retrieving documents chunk by chunk works well with many types of text, but it can fail with documents in which the meaning of a given span — say, numbers...
+
+---
+

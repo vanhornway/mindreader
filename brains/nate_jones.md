@@ -326,3 +326,33 @@ Patrick Stokes has a fairly blunt description of how the software industry initi
 
 ---
 
+## Your AI can do more than you’ve been asking it to. These 3 skills make it try the more ambitious version, write for people who weren’t in the room and teach it your judgment.
+
+**Source:** Substack (Nate's Newsletter) | **Date:** Wed, 23 De
+**URL:** https://natesnewsletter.substack.com/p/ai-skills-edge-same-model
+**Tags:** 
+
+Tobi Lütke, the CEO of Shopify, told podcast host David Senra a wonderful story about how he gets AI to speed up code that’s already been pretty thoroughly optimized. He tells the model that a very gifted engineer friend of his has looked at the code and sees a way to make it run ten times faster. T...
+
+---
+
+## Should you still start a software company in 2027? Look for problems that get worse as AI gets better, then test which ones customers would pay you to solve.
+
+**Source:** Substack (Nate's Newsletter) | **Date:** Tue, 22 De
+**URL:** https://natesnewsletter.substack.com/p/is-saas-dead
+**Tags:** 
+
+How is it possible that you’ve never been more capable of building software in your entire life and you’ve never been less sure that you should? I think coding is largely solved. We haven’t solved architecture. We haven’t solved maintenance. And we certainly haven’t solved the problem of thinking lo...
+
+---
+
+## Executive Briefing: MongoDB's Pete Johnson asks leaders which AI model will be best for their agents in 18 months. Why your company's memory could matter more.
+
+**Source:** Substack (Nate's Newsletter) | **Date:** Sun, 20 De
+**URL:** https://natesnewsletter.substack.com/p/enterprise-ai-agent-memory
+**Tags:** 
+
+By December of next year, I fully expect to get the benefit of another year’s worth of work at Anthropic every time I open Claude. So will everybody I compete with. What I’m much less clear on is how much benefit I’m going to get from another year’s worth of work at my own company. I think memory is...
+
+---
+

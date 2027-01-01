@@ -356,3 +356,33 @@ By December of next year, I fully expect to get the benefit of another year’s 
 
 ---
 
+## You have a project that would take a team, and you don't have a team. My orchestration kit gives you eight ways to put AIs on it, with a prompt to copy for each.
+
+**Source:** Substack (Nate's Newsletter) | **Date:** Thu, 31 De
+**URL:** https://natesnewsletter.substack.com/p/ai-agent-orchestration
+**Tags:** 
+
+I want you to look at the clocks on these two games. In the first game, it’s eight o’clock in the morning. In the second game, it’s 7:30. OpenAI’s GPT-6.3 Astra built both of them. I asked both teams to give me $500, an empty vending machine and a year to build a business. Independently, they decide...
+
+---
+
+## Spending three hours every Friday checking your team's work? My test kit helps you find out how much Claude Sonnet 5.6 or Opus 5.6 can take on, and what they'd miss.
+
+**Source:** Substack (Nate's Newsletter) | **Date:** Tue, 29 De
+**URL:** https://natesnewsletter.substack.com/p/claude-sonnet-vs-opus-5-6
+**Tags:** 
+
+I asked Claude Opus 5.6 to make me a movie about a flight that took 37 minutes to get to Seattle and then sat on the ground for more than 11 hours in the snow. At one point you see a little kid in the window of the airplane waiting to get to the gate. Opus put a knit hat on the kid. I love that deta...
+
+---
+
+## Executive briefing: An employee sent about $25 million after a video call with a fake CFO. What you tell the bank, and your team, in the first few minutes.
+
+**Source:** Substack (Nate's Newsletter) | **Date:** Sun, 27 De
+**URL:** https://natesnewsletter.substack.com/p/protect-family-business-ai-scams
+**Tags:** 
+
+Suppose your mom gets a text from you. You broke your phone. Would she save your new number? She does. You text back and forth for a couple of months. Eventually, you need her to cover a deposit. Your mom knows all about phishing. She gets out of the text conversation, goes into Contacts, looks up h...
+
+---
+
